@@ -1,0 +1,6 @@
+{
+  "name": "EduNexus AI",
+  "description": "An AI-powered smart university management and personalized learning platform with RAG study studio, AI faculty agent, GPA analytics, exams, and coding arena.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,1368 @@
+# PRODUCT REQUIREMENTS DOCUMENT (PRD)
+
+# EduNexus AI
+### An AI-Powered Smart University Management and Personalized Learning Platform
+
+**Project Type:** Final Year Major Project  
+**Product Category:** EdTech / AI-powered Learning Management System  
+**Version:** 1.0  
+**Status:** Proposed  
+**Platform:** Web Application  
+**Target Users:** Students, Faculty Members, University Administrators
+
+---
+
+# 1. PROJECT OVERVIEW
+
+## 1.1 Introduction
+
+EduNexus AI is an AI-powered educational technology platform designed to modernize traditional university management and digital learning systems.
+
+The platform provides a centralized ecosystem where students, faculty members, and administrators can manage academic activities, access learning resources, conduct examinations, track performance, and interact with intelligent AI-powered educational services.
+
+Unlike traditional Learning Management Systems (LMS), EduNexus AI integrates Generative AI, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), Machine Learning, and autonomous AI agents to provide personalized learning experiences and automate academic workflows.
+
+The platform includes an innovative AI Faculty Agent capable of conducting scheduled online classes using an AI-powered virtual avatar when an authorized faculty member is unavailable.
+
+The application will be developed using Next.js, Express.js, MongoDB, Python, Generative AI, RAG, LLMs, and other modern technologies.
+
+## 1.2 Project Vision
+
+To build an intelligent university ecosystem that connects academic management, personalized education, AI-powered teaching, student performance analytics, and career development into a single platform.
+
+## 1.3 Problem Statement
+
+Traditional educational institutions face several challenges:
+
+1. Academic activities are distributed across multiple platforms.
+2. Students struggle to understand complex study materials.
+3. Faculty members spend significant time managing academic activities.
+4. Students lack personalized academic performance analysis.
+5. Universities face difficulties maintaining centralized attendance and examination records.
+6. Students lack structured placement preparation and coding practice.
+7. Faculty absence can interrupt scheduled academic activities.
+8. Traditional LMS platforms provide limited AI-powered learning assistance.
+
+## 1.4 Proposed Solution
+
+EduNexus AI addresses these challenges through a centralized, role-based educational ecosystem.
+
+The platform will provide:
+
+- Academic and course management.
+- Study material sharing.
+- AI-powered document understanding.
+- Online classrooms.
+- Online examinations and assignments.
+- Attendance management.
+- GPA and CGPA analytics.
+- AI-based GPA prediction.
+- Coding contests and DSA preparation.
+- Placement preparation.
+- University event management.
+- Automated notifications.
+- AI-powered virtual faculty agents.
+- Personalized student learning recommendations.
+
+---
+
+# 2. PROJECT OBJECTIVES
+
+The primary objectives are:
+
+1. Develop a centralized university management platform.
+2. Implement secure role-based authentication and authorization.
+3. Simplify academic resource sharing and management.
+4. Integrate Generative AI for intelligent learning assistance.
+5. Implement RAG for context-aware document question answering.
+6. Provide AI-generated notes, summaries, quizzes, and educational diagrams.
+7. Automate online examinations and assignment management.
+8. Provide academic performance analytics and GPA prediction.
+9. Build a competitive coding and placement preparation environment.
+10. Develop an AI Faculty Agent for automated virtual teaching.
+11. Apply scalable software architecture and system design principles.
+
+---
+
+# 3. USER ROLES AND PERMISSIONS
+
+The system will support three primary user roles.
+
+## 3.1 Student
+
+Students can:
+
+- Register and create accounts.
+- Manage personal and academic profiles.
+- View enrolled courses.
+- Access faculty-uploaded study materials.
+- Ask questions using the AI Study Assistant.
+- Generate AI-powered notes.
+- Attend online classes.
+- Submit assignments.
+- Participate in online examinations.
+- View examination results.
+- Track attendance.
+- Calculate GPA and CGPA.
+- Predict future GPA.
+- Participate in coding contests.
+- Practice daily DSA problems.
+- Access placement preparation resources.
+- Register for university events and examinations.
+- Download examination admit cards.
+- View academic progress and leaderboards.
+- Receive notifications.
+
+## 3.2 Faculty
+
+Faculty members can:
+
+- Register and create faculty profiles.
+- Manage assigned courses.
+- Upload and share learning materials.
+- Create assignments.
+- Conduct online examinations.
+- Schedule online classes.
+- Manage attendance.
+- Evaluate student submissions.
+- Publish examination results.
+- Create coding challenges.
+- Publish announcements.
+- Manage course events.
+- View student performance analytics.
+- Configure AI teaching agents.
+- Assign an AI Faculty Agent to approved class schedules.
+- Review AI-generated lecture reports.
+
+## 3.3 Super Administrator
+
+Administrators can:
+
+- Manage all student accounts.
+- Manage faculty accounts.
+- Approve faculty registrations.
+- Create departments.
+- Manage academic sessions.
+- Assign faculty to courses.
+- Manage course enrollment.
+- Manage institutional timetables.
+- Manage examination schedules.
+- Publish institutional announcements.
+- Manage events and registrations.
+- Monitor system activities.
+- View institutional analytics.
+- Manage platform configuration.
+- Review audit logs.
+
+---
+
+# 4. FUNCTIONAL REQUIREMENTS
+
+# MODULE 1: AUTHENTICATION AND USER MANAGEMENT
+
+**Module ID:** FR-01
+
+### Description
+
+The platform must provide secure authentication and role-based access control.
+
+### Features
+
+- Student registration.
+- Faculty registration.
+- Admin-controlled faculty verification.
+- Login and logout.
+- Email verification.
+- Password reset.
+- JWT authentication.
+- Refresh-token management.
+- Role-based authorization.
+- Profile creation and management.
+- Profile picture upload.
+- Academic information management.
+- Account activation and deactivation.
+
+### Profile Information
+
+Student profile:
+- Full name.
+- Email.
+- Student ID.
+- Department.
+- Semester.
+- Academic session.
+- Enrollment year.
+- Profile picture.
+- Contact information.
+
+Faculty profile:
+- Full name.
+- Email.
+- Faculty ID.
+- Department.
+- Designation.
+- Assigned subjects.
+- Professional information.
+
+### Acceptance Criteria
+
+- Users must access only their authorized dashboards.
+- Students cannot access faculty or administrator functionalities.
+- Faculty accounts must be verified before accessing protected faculty features.
+- Unauthorized API requests must be rejected.
+
+---
+
+# MODULE 2: STUDENT DASHBOARD
+
+**Module ID:** FR-02
+
+### Description
+
+The student dashboard provides a personalized overview of academic activities.
+
+### Features
+
+- Academic overview.
+- Enrolled courses.
+- Today's timetable.
+- Upcoming classes.
+- Upcoming examinations.
+- Assignment deadlines.
+- Attendance percentage.
+- Current semester GPA.
+- Overall CGPA.
+- Academic progress charts.
+- New study material notifications.
+- Upcoming university events.
+- Daily DSA challenges.
+- Placement preparation progress.
+- AI learning recommendations.
+- Notification center.
+
+### Acceptance Criteria
+
+The dashboard must display data relevant to the authenticated student and update when new academic activities or results become available.
+
+---
+
+# MODULE 3: FACULTY DASHBOARD
+
+**Module ID:** FR-03
+
+### Description
+
+The faculty dashboard provides tools for managing academic activities.
+
+### Features
+
+- Assigned course overview.
+- Student enrollment information.
+- Course management.
+- Study material uploads.
+- Assignment management.
+- Examination management.
+- Class scheduling.
+- Attendance management.
+- Student performance reports.
+- Course announcements.
+- AI Faculty Agent configuration.
+- Academic activity history.
+
+### Acceptance Criteria
+
+Faculty members must only manage courses and students assigned to their authorized academic responsibilities.
+
+---
+
+# MODULE 4: COURSE AND STUDY MATERIAL MANAGEMENT
+
+**Module ID:** FR-04
+
+### Description
+
+The platform must allow faculty members to create courses and share academic resources with enrolled students.
+
+### Faculty Features
+
+- Create courses.
+- Update course information.
+- Upload PDFs.
+- Upload PPT files.
+- Upload DOCX files.
+- Upload images.
+- Share video lectures.
+- Organize materials by unit and chapter.
+- Update or delete materials.
+- Publish announcements.
+- Schedule material availability.
+
+### Student Features
+
+- View enrolled courses.
+- Access study materials.
+- Download documents.
+- View video lectures.
+- Search materials.
+- Bookmark important resources.
+- Access AI-powered document assistance.
+
+### Acceptance Criteria
+
+Newly published materials must become accessible to authorized students and trigger the document-processing workflow for AI indexing.
+
+---
+
+# MODULE 5: AI STUDY ASSISTANT (RAG + LLM)
+
+**Module ID:** FR-05
+
+### Description
+
+An AI-powered learning assistant that helps students understand faculty-uploaded academic resources using Retrieval-Augmented Generation.
+
+### Core Technologies
+
+- Large Language Models.
+- Retrieval-Augmented Generation.
+- Text embeddings.
+- Vector databases.
+- Semantic search.
+- Document processing.
+
+### Features
+
+1. Ask questions about uploaded PDFs.
+2. Generate simplified explanations.
+3. Summarize chapters.
+4. Generate structured revision notes.
+5. Explain difficult concepts step by step.
+6. Generate multiple-choice questions.
+7. Generate short-answer questions.
+8. Generate flashcards.
+9. Generate mind maps.
+10. Generate educational diagrams.
+11. Support multilingual explanations.
+12. Provide references to source documents and pages.
+13. Maintain AI conversation history.
+14. Allow students to ask follow-up questions.
+
+### RAG Workflow
+
+1. Faculty uploads academic material.
+2. Backend extracts document text.
+3. Extracted text is divided into chunks.
+4. Embedding models convert chunks into vectors.
+5. Vectors are stored in a vector database.
+6. Student submits a question.
+7. The question is converted into an embedding.
+8. Relevant chunks are retrieved through similarity search.
+9. Retrieved context is provided to the LLM.
+10. The LLM generates a contextual answer.
+11. The answer is returned with source references.
+
+### Acceptance Criteria
+
+- AI responses should prioritize approved course materials.
+- Answers should include source references whenever available.
+- The assistant should indicate when relevant information cannot be found.
+- Students must not access documents belonging to unauthorized courses.
+
+---
+
+# MODULE 6: AI NOTES AND VISUAL LEARNING GENERATOR
+
+**Module ID:** FR-06
+
+### Description
+
+Students can convert academic documents into different learning formats.
+
+### Features
+
+- AI-generated revision notes.
+- Simplified chapter notes.
+- Handwritten-style notes.
+- Topic-wise summaries.
+- Mind maps.
+- Flowcharts.
+- Infographics.
+- Architecture diagrams.
+- Flashcards.
+- Important examination questions.
+- Last-minute revision sheets.
+- Downloadable notes.
+
+### Example
+
+Input: Operating System PDF.
+
+Expected output:
+
+- Process management notes.
+- CPU scheduling mind map.
+- Process lifecycle diagram.
+- Important MCQs.
+- Short-answer questions.
+- Interview preparation questions.
+
+### Acceptance Criteria
+
+Generated content must be associated with the original course material and available for student review and download.
+
+---
+
+# MODULE 7: ONLINE CLASSROOM
+
+**Module ID:** FR-07
+
+### Description
+
+The platform must support real-time online classes between faculty and students.
+
+### Features
+
+- Schedule online classes.
+- Join classroom using a secure link.
+- Live video and audio communication.
+- Screen sharing.
+- Presentation sharing.
+- Real-time chat.
+- Student question sessions.
+- Class recording with consent.
+- Class attendance.
+- Class notifications.
+- Post-class summaries.
+
+### Technical Requirements
+
+- WebRTC or LiveKit.
+- Socket.IO for signaling and real-time events.
+- Secure classroom access.
+- Session management.
+
+### Acceptance Criteria
+
+Only authorized faculty and enrolled students can join a course classroom.
+
+---
+
+# MODULE 8: AI FACULTY AGENT AND VIRTUAL AVATAR
+
+**Module ID:** FR-08
+
+### Description
+
+This module provides an AI-powered virtual teaching agent that can conduct approved scheduled classes when a faculty member is unavailable.
+
+This is one of the platform's primary innovative features.
+
+### Problem
+
+Faculty members may occasionally be unable to attend scheduled classes because of emergencies or other commitments.
+
+### Proposed Solution
+
+Authorized faculty members can assign an AI teaching agent to an eligible class schedule.
+
+### Faculty Workflow
+
+1. Faculty selects an upcoming class.
+2. Faculty marks themselves unavailable.
+3. Faculty selects the AI Faculty Agent option.
+4. Faculty chooses the relevant course and topic.
+5. Faculty selects approved study materials.
+6. AI generates a lecture plan.
+7. Faculty reviews and approves the lecture plan.
+8. AI agent is scheduled to join the classroom.
+
+### AI Faculty Agent Features
+
+- Virtual AI avatar.
+- AI-generated lecture scripts.
+- Text-to-speech.
+- Speech-to-text.
+- Real-time student interaction.
+- RAG-based question answering.
+- Automatic presentation generation.
+- Topic-wise explanations.
+- Educational diagram presentation.
+- Session summaries.
+- Question and answer reports.
+- Lecture completion reports.
+
+### AI Teaching Workflow
+
+1. Scheduler identifies the assigned class.
+2. AI agent retrieves the approved course material.
+3. LLM prepares teaching responses.
+4. TTS generates spoken explanations.
+5. Avatar synchronizes speech and animation.
+6. Students interact through voice or text.
+7. AI responds using approved course knowledge.
+8. Session data is recorded.
+9. A post-class report is generated.
+
+### Technical Requirements
+
+- LLM integration.
+- RAG pipeline.
+- Speech recognition.
+- Text-to-speech.
+- Virtual avatar technology.
+- WebRTC.
+- AI agent orchestration.
+- Background job scheduling.
+
+### Safety and Governance
+
+- Avatar must clearly identify itself as AI.
+- Faculty must approve lecture materials and teaching plans.
+- AI must not independently modify grades or institutional records.
+- Faculty and administrators must be able to review session reports.
+- AI sessions must be logged.
+- If the AI service fails, the system must notify users and provide an approved fallback.
+
+### Acceptance Criteria
+
+The AI agent must be able to join an authorized scheduled class, deliver its approved lesson, respond to student questions within the supported knowledge scope, and generate a session report.
+
+---
+
+# MODULE 9: ONLINE EXAMINATION SYSTEM
+
+**Module ID:** FR-09
+
+### Description
+
+Faculty members can create and conduct online examinations.
+
+### Faculty Features
+
+- Create examinations.
+- Set examination duration.
+- Configure total marks.
+- Create MCQs.
+- Create descriptive questions.
+- Upload question banks.
+- Set marking schemes.
+- Schedule examinations.
+- Publish results.
+
+### Student Features
+
+- View examination schedules.
+- Register for eligible examinations.
+- Start examinations.
+- View remaining time.
+- Navigate between questions.
+- Save answers.
+- Submit answers.
+- View published results.
+- Access faculty feedback.
+
+### Advanced Features
+
+- Randomized questions.
+- Randomized answer options.
+- Automatic MCQ evaluation.
+- Descriptive answer evaluation suggestions.
+- Examination activity logs.
+- Basic suspicious-activity monitoring.
+
+### Acceptance Criteria
+
+- Examination attempts must be securely associated with students.
+- Submissions must be stored reliably.
+- Students cannot modify submitted answers after the permitted submission period.
+- MCQ results must be calculated automatically.
+
+---
+
+# MODULE 10: ONLINE ASSIGNMENT MANAGEMENT
+
+**Module ID:** FR-10
+
+### Faculty Features
+
+- Create assignments.
+- Add instructions.
+- Attach reference materials.
+- Set deadlines.
+- Configure marks.
+- Review submissions.
+- Provide feedback.
+- Publish assignment results.
+
+### Student Features
+
+- View assignments.
+- Receive deadline notifications.
+- Submit text responses.
+- Upload files.
+- View submission history.
+- Check evaluation status.
+- View marks and faculty feedback.
+
+### Advanced Features
+
+- AI-assisted evaluation.
+- Similarity checking.
+- Automatic deadline reminders.
+- Late submission tracking.
+
+---
+
+# MODULE 11: ATTENDANCE MANAGEMENT
+
+**Module ID:** FR-11
+
+### Description
+
+The platform must provide centralized attendance tracking.
+
+### Features
+
+- Faculty attendance marking.
+- Subject-wise attendance.
+- Daily attendance reports.
+- Monthly attendance reports.
+- Student attendance dashboard.
+- Attendance percentage calculation.
+- Attendance shortage alerts.
+- Attendance correction requests.
+- Online class attendance integration.
+- QR-based attendance.
+
+### Acceptance Criteria
+
+Attendance records must be associated with the student, course, faculty member, and corresponding class session.
+
+Only authorized users can modify attendance records, and changes must be audited.
+
+---
+
+# MODULE 12: GPA AND CGPA ANALYTICS AND PREDICTION
+
+**Module ID:** FR-12
+
+### Description
+
+Students can analyze historical academic performance and estimate future GPA using machine learning.
+
+### Features
+
+- Semester GPA calculator.
+- Overall CGPA calculator.
+- Subject-wise performance.
+- Historical result tracking.
+- Academic progress charts.
+- GPA prediction.
+- Performance trend analysis.
+- Subject-wise weakness detection.
+- Personalized academic recommendations.
+
+### Prediction Inputs
+
+- Previous semester GPA.
+- Subject marks.
+- Credit information.
+- Internal assessment scores.
+- Assignment performance.
+- Examination performance.
+- Other validated academic indicators.
+
+### Machine Learning Models
+
+- Linear Regression.
+- Random Forest Regression.
+- Gradient Boosting Regression.
+
+### Expected Output
+
+- Estimated GPA.
+- Predicted performance range.
+- Subject-wise improvement suggestions.
+- Historical comparison.
+- Academic performance trends.
+
+### Acceptance Criteria
+
+Predictions must use validated academic data and clearly communicate uncertainty. The model must not present estimates as guaranteed results.
+
+---
+
+# MODULE 13: CODING CONTEST AND DSA PRACTICE
+
+**Module ID:** FR-13
+
+### Description
+
+The platform must provide a competitive programming environment for students.
+
+### Features
+
+- Daily DSA problem.
+- Topic-wise questions.
+- Difficulty levels.
+- Online code editor.
+- Programming language selection.
+- Code submissions.
+- Automated test cases.
+- Submission history.
+- Coding contests.
+- Contest timers.
+- Leaderboards.
+- Problem explanations.
+- AI-powered hints.
+- AI solution explanations.
+- Streak tracking.
+- Coding performance analytics.
+
+### Supported Languages
+
+- C++.
+- Java.
+- Python.
+- JavaScript.
+
+### Technical Requirements
+
+- Code editor.
+- Judge0 or equivalent isolated execution service.
+- Test-case evaluation.
+- Background job processing.
+- Contest management.
+- Submission tracking.
+
+### Acceptance Criteria
+
+Code submissions must be executed in an isolated environment, evaluated against configured test cases, and associated with the correct student and problem.
+
+---
+
+# MODULE 14: PLACEMENT PREPARATION AND CAREER DEVELOPMENT
+
+**Module ID:** FR-14
+
+### Description
+
+A dedicated career preparation environment for university students.
+
+### Features
+
+- Daily DSA practice.
+- Technical interview questions.
+- Company-wise preparation.
+- Aptitude questions.
+- HR interview preparation.
+- AI mock interviews.
+- Resume builder.
+- AI resume analyzer.
+- Skill-gap analysis.
+- Personalized preparation roadmap.
+- Placement progress tracking.
+- Company opportunity announcements.
+
+### AI Resume Analyzer
+
+Students upload their resumes.
+
+AI analyzes:
+
+- Technical skills.
+- Project descriptions.
+- Experience descriptions.
+- Missing skills.
+- Resume structure.
+- ATS-style compatibility indicators.
+
+It then provides suggestions and recommended learning resources.
+
+---
+
+# MODULE 15: EVENTS AND EXAMINATION REGISTRATION
+
+**Module ID:** FR-15
+
+### Description
+
+The system provides centralized university event and examination registration management.
+
+### Features
+
+- Publish events.
+- Event descriptions.
+- Registration forms.
+- Registration deadlines.
+- Event participation tracking.
+- Workshop registration.
+- Seminar registration.
+- Hackathon registration.
+- Examination registration.
+- Eligibility validation.
+- Registration confirmation.
+- Admit card generation.
+- Admit card download.
+
+### Acceptance Criteria
+
+Students must be able to register only for events and examinations for which they satisfy the configured eligibility requirements.
+
+---
+
+# MODULE 16: NOTIFICATION SYSTEM
+
+**Module ID:** FR-16
+
+### Description
+
+A centralized notification system for academic updates.
+
+### Notification Types
+
+- New study materials.
+- Upcoming classes.
+- Assignment deadlines.
+- Examination announcements.
+- Examination registration.
+- Attendance shortages.
+- New events.
+- Coding competitions.
+- Placement opportunities.
+- AI-generated learning recommendations.
+
+### Delivery Methods
+
+- In-app notifications.
+- Real-time notifications.
+- Email notifications.
+- Optional push notifications.
+
+### Technical Requirements
+
+- Socket.IO.
+- Redis/BullMQ.
+- Email service integration.
+
+---
+
+# MODULE 17: LEADERBOARD AND STUDENT PROGRESS
+
+**Module ID:** FR-17
+
+### Description
+
+The platform must encourage continuous learning through gamification.
+
+### Features
+
+- Daily DSA ranking.
+- Weekly coding ranking.
+- Monthly performance ranking.
+- Assignment completion tracking.
+- Course progress.
+- Learning streaks.
+- Contest performance.
+- Placement preparation progress.
+- Achievement badges.
+- Points and rewards.
+
+Leaderboard rankings should use transparent scoring rules and separate academic marks from optional gamification points.
+
+---
+
+# 5. NON-FUNCTIONAL REQUIREMENTS
+
+## 5.1 Security
+
+- Secure password hashing.
+- JWT authentication.
+- Role-based authorization.
+- Input validation.
+- Rate limiting.
+- Secure file uploads.
+- API protection.
+- Audit logging.
+- Data access controls.
+
+## 5.2 Performance
+
+- Efficient database queries.
+- Database indexing.
+- Redis caching.
+- API pagination.
+- Background processing.
+- Optimized document retrieval.
+- Asynchronous AI processing.
+
+## 5.3 Scalability
+
+- Modular backend architecture.
+- Horizontally scalable services.
+- Independent AI processing.
+- Queue-based background tasks.
+- Cloud storage integration.
+
+## 5.4 Reliability
+
+- Database backup.
+- Error handling.
+- Retry mechanisms.
+- Monitoring.
+- Graceful AI service failure.
+- Reliable examination submissions.
+
+## 5.5 Privacy
+
+- Secure handling of academic records.
+- Role-restricted data access.
+- Student consent for optional recordings.
+- Controlled document access.
+- Secure AI data processing.
+- Retention policies for sensitive academic records.
+
+---
+
+# 6. SYSTEM ARCHITECTURE
+
+The platform will follow a modular architecture.
+
+## 6.1 Frontend
+
+Technology:
+- Next.js.
+- React.js.
+- TypeScript.
+- Tailwind CSS.
+- Shadcn UI.
+
+Responsibilities:
+- Student dashboard.
+- Faculty dashboard.
+- Admin dashboard.
+- AI Study Assistant.
+- Virtual classroom.
+- Examination interface.
+- Coding environment.
+- Analytics dashboard.
+
+## 6.2 Backend
+
+Technology:
+- Node.js.
+- Express.js.
+
+Responsibilities:
+- Authentication.
+- User management.
+- Course management.
+- Academic operations.
+- Examination management.
+- Assignment management.
+- Attendance.
+- Events.
+- Notifications.
+- AI service integration.
+- API management.
+
+## 6.3 Database
+
+Technology:
+- MongoDB.
+- Redis.
+- Vector database.
+
+MongoDB collections:
+
+1. users
+2. studentProfiles
+3. facultyProfiles
+4. departments
+5. courses
+6. enrollments
+7. materials
+8. documentChunks
+9. classes
+10. assignments
+11. submissions
+12. exams
+13. questions
+14. examAttempts
+15. attendance
+16. events
+17. registrations
+18. notifications
+19. contests
+20. problems
+21. codeSubmissions
+22. academicRecords
+23. aiSessions
+24. aiAgents
+25. aiClassSessions
+26. leaderboard
+27. auditLogs
+
+## 6.4 AI Services
+
+Technology:
+- Python.
+- FastAPI.
+- LLM APIs.
+- LangChain or LangGraph.
+- Embedding models.
+- Scikit-learn.
+- Vector database.
+
+Responsibilities:
+- RAG pipeline.
+- AI Study Assistant.
+- Notes generation.
+- Quiz generation.
+- GPA prediction.
+- Resume analysis.
+- AI Faculty Agent.
+- Personalized learning recommendations.
+
+## 6.5 Real-Time Services
+
+Technology:
+- Socket.IO.
+- WebRTC.
+- LiveKit.
+
+Responsibilities:
+- Live classrooms.
+- Real-time notifications.
+- Chat.
+- AI avatar communication.
+- Online class synchronization.
+
+## 6.6 Infrastructure
+
+Technology:
+- Docker.
+- GitHub Actions.
+- Cloud storage.
+- Redis.
+- Vercel.
+- AWS / Render.
+
+---
+
+# 7. HIGH-LEVEL DATA FLOW
+
+## 7.1 Study Material to AI Learning
+
+Faculty Uploads Material
+→ Express Backend
+→ Cloud Storage
+→ Document Extraction
+→ Text Chunking
+→ Embedding Generation
+→ Vector Database
+→ Student Question
+→ Semantic Retrieval
+→ LLM
+→ Contextual Answer with Citations.
+
+## 7.2 AI Faculty Agent
+
+Faculty Marks Unavailable
+→ Faculty Assigns AI Agent
+→ Lecture Material Selection
+→ Lecture Plan Generation
+→ Faculty Approval
+→ Scheduled AI Agent Activation
+→ RAG + LLM
+→ Speech Generation
+→ Virtual Avatar
+→ Live Classroom
+→ Session Summary.
+
+## 7.3 GPA Prediction
+
+Academic Data Collection
+→ Data Validation
+→ Feature Engineering
+→ Machine Learning Model
+→ GPA Prediction
+→ Performance Analysis
+→ Personalized Recommendations.
+
+## 7.4 Coding Contest
+
+Faculty Creates Contest
+→ Student Registers
+→ Contest Starts
+→ Student Submits Code
+→ Isolated Code Execution
+→ Test Case Evaluation
+→ Score Calculation
+→ Leaderboard Update.
+
+---
+
+# 8. API REQUIREMENTS
+
+Base URL: /api/v1
+
+## Authentication
+- POST /auth/register
+- POST /auth/login
+- POST /auth/logout
+- POST /auth/refresh
+- POST /auth/forgot-password
+- POST /auth/reset-password
+
+## Users
+- GET /users/profile
+- PUT /users/profile
+- GET /users/:id
+
+## Courses
+- POST /courses
+- GET /courses
+- GET /courses/:id
+- PUT /courses/:id
+- DELETE /courses/:id
+
+## Materials
+- POST /materials/upload
+- GET /materials
+- GET /materials/:id
+- DELETE /materials/:id
+
+## AI
+- POST /ai/chat
+- POST /ai/generate-notes
+- POST /ai/generate-quiz
+- POST /ai/generate-mindmap
+- POST /ai/summarize
+
+## Classes
+- POST /classes
+- GET /classes
+- POST /classes/:id/join
+
+## Assignments
+- POST /assignments
+- GET /assignments
+- POST /assignments/:id/submit
+
+## Examinations
+- POST /exams
+- GET /exams
+- POST /exams/:id/start
+- POST /exams/:id/submit
+
+## Attendance
+- POST /attendance
+- GET /attendance
+- GET /attendance/report
+
+## GPA Analytics
+- GET /analytics/gpa
+- POST /analytics/predict
+
+## Coding
+- GET /problems
+- POST /contests
+- POST /submissions
+- GET /leaderboard
+
+## AI Faculty Agent
+- POST /ai-agents
+- GET /ai-agents
+- POST /ai-agents/:id/assign
+- POST /ai-agents/:id/approve
+- GET /ai-agents/:id/report
+
+## Events
+- POST /events
+- GET /events
+- POST /events/:id/register
+
+## Notifications
+- GET /notifications
+- PUT /notifications/:id/read
+
+---
+
+# 9. DEVELOPMENT MILESTONES
+
+## Phase 1: Project Foundation
+- Repository setup.
+- Next.js setup.
+- Express.js setup.
+- MongoDB connection.
+- Authentication.
+- RBAC.
+- Profile management.
+- Dashboard development.
+
+## Phase 2: Academic Management
+- Course management.
+- Material uploads.
+- Assignments.
+- Examinations.
+- Attendance.
+- Timetable.
+- Events.
+- Notifications.
+
+## Phase 3: Generative AI and RAG
+- Document extraction.
+- Text chunking.
+- Embedding generation.
+- Vector storage.
+- RAG implementation.
+- AI chatbot.
+- Notes generation.
+- Quiz generation.
+
+## Phase 4: Academic Analytics
+- GPA calculator.
+- CGPA calculator.
+- Machine learning model.
+- Performance analytics.
+- Personalized recommendations.
+
+## Phase 5: Coding and Placement
+- DSA question bank.
+- Code editor.
+- Code execution integration.
+- Coding contests.
+- Leaderboard.
+- Resume analyzer.
+- Placement dashboard.
+
+## Phase 6: AI Faculty Agent
+- Agent configuration.
+- Lecture planning.
+- RAG integration.
+- Speech recognition.
+- Text-to-speech.
+- Avatar integration.
+- Real-time classroom integration.
+- Session reporting.
+
+## Phase 7: Testing and Deployment
+- Unit testing.
+- Integration testing.
+- API testing.
+- Security testing.
+- Performance testing.
+- Docker configuration.
+- Deployment.
+- Documentation.
+
+---
+
+# 10. TESTING REQUIREMENTS
+
+The system must undergo:
+
+1. Unit testing.
+2. Integration testing.
+3. Authentication testing.
+4. Role-based access testing.
+5. API testing.
+6. Database testing.
+7. AI response evaluation.
+8. RAG retrieval evaluation.
+9. GPA model evaluation.
+10. Real-time communication testing.
+11. Examination submission testing.
+12. Security testing.
+13. Performance testing.
+14. User acceptance testing.
+
+---
+
+# 11. SUCCESS METRICS
+
+The project's success will be measured through:
+
+- Successful role-based access.
+- Reliable academic data management.
+- Successful document upload and indexing.
+- Relevant RAG responses with source references.
+- Successful AI note and quiz generation.
+- Accurate GPA calculations.
+- Evaluated GPA prediction performance.
+- Reliable assignment and examination submissions.
+- Correct attendance calculations.
+- Successful coding submissions and test execution.
+- Successful AI classroom demonstration.
+- Student and faculty usability feedback.
+
+---
+
+# 12. MVP SCOPE
+
+The initial Minimum Viable Product will include:
+
+1. Student, Faculty and Admin authentication.
+2. Role-based dashboards.
+3. User profile management.
+4. Course management.
+5. Study material upload.
+6. AI Study Assistant using RAG.
+7. AI notes and quiz generation.
+8. Online assignments.
+9. Online examinations.
+10. Attendance management.
+11. GPA and CGPA calculator.
+12. Basic GPA prediction.
+13. Events and notifications.
+14. Daily DSA challenges.
+15. Basic leaderboard.
+
+Advanced features such as the AI Faculty Avatar, full-scale coding contests, advanced AI mock interviews, and sophisticated proctoring can be implemented as subsequent development milestones.
+
+---
+
+# 13. FUTURE SCOPE
+
+Potential future enhancements include:
+
+- Multilingual AI teaching agents.
+- Realistic 3D AI Faculty Avatars.
+- Personalized AI learning companions.
+- AI-powered examination proctoring.
+- Adaptive examinations.
+- Predictive student dropout analysis.
+- AI timetable optimization.
+- Automated question-paper generation.
+- Advanced career recommendation systems.
+- Integration with university ERP systems.
+- Mobile applications.
+- Institution-wide learning analytics.
+
+---
+
+# 14. EXPECTED OUTCOME
+
+EduNexus AI will provide an integrated educational technology platform that combines university administration, academic management, personalized learning, predictive analytics, and autonomous AI teaching capabilities.
+
+The platform aims to reduce repetitive academic work, improve learning accessibility, encourage continuous skill development, and provide students with data-driven academic and career guidance.
+
+It will demonstrate practical applications of full-stack development, modern system design, Generative AI, Retrieval-Augmented Generation, Large Language Models, Machine Learning, and real-time distributed systems.
+
+---
+
+# 15. OFFICIAL PROJECT TITLE
+
+**EduNexus AI: Design and Development of an Intelligent University Management and Personalized Learning Platform Using Generative AI, Retrieval-Augmented Generation, Machine Learning, and Autonomous AI Agents.**
+
+**Proposed Technology Stack:**
+- Frontend: Next.js, React.js, TypeScript.
+- Backend: Node.js, Express.js.
+- Database: MongoDB.
+- AI Backend: Python, FastAPI.
+- AI Technologies: LLM, RAG, Generative AI, Machine Learning.
+- Real-Time: Socket.IO, WebRTC.
+- Infrastructure: Docker, Redis, Cloud Storage.
+
+**End of Product Requirements Document.**
